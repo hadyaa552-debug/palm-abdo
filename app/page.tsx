@@ -348,7 +348,7 @@ export default function Home() {
 
           <Reveal delay={.2}>
             <div style={{ marginTop: 16, background: "rgba(139,26,26,.04)", borderRadius: 8, padding: "14px 20px", border: "1px solid rgba(139,26,26,.08)", textAlign: "center" }}>
-              <span style={{ fontSize: ".82rem", color: "#8B1A1A", fontWeight: 700 }}>💰 عمولة الوسطاء: 3%</span>
+              <span style={{ fontSize: ".82rem", color: "#8B1A1A", fontWeight: 700 }}>احجز وحدتك الان</span>
             </div>
           </Reveal>
         </div>
