@@ -3,8 +3,8 @@ import React, { useState, useEffect, useRef } from "react"
 
 const PHONE = "+201116663367"
 const WA = "https://wa.me/201116663367"
-const WEB3_KEY = "48acd3d1-c542-416f-8690-c3ca9045ad6c"
-const CC_EMAIL = "Hadysaad897@gmail.com"
+const WEB3_KEY = "a395f96b-18a3-41fe-8868-a6cb79a15ebf"
+const CC_EMAIL = "abdoo.elrean@gmail.com"
 
 const STATS = [
   { val: "1,400", label: "فدان" },
